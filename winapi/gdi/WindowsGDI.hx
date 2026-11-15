@@ -295,9 +295,10 @@ class WindowsGDI
 @:dox(hide)
 class WindowsGDIEffect
 {
-	public function update()
-	{
-	}
+	// No more errors because this stupid thing not exists
+	public function new() {}
+	
+	public function update() {}
 }
 
 #if (HX_WINDOWS || windows)
